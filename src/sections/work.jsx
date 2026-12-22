@@ -103,9 +103,9 @@ function Work() {
 
       {/* Professional Experience */}
 <div className="mx-auto mt-12 max-w-[1400px] px-5 sm:px-8 lg:px-12">
-  <h3 className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#4D5440]">
-    Professional Experience
-  </h3>
+<h3 className="mb-6 text-2xl font-semibold tracking-[-0.04em] text-[#4D5440] sm:text-3xl">
+  Professional Experience
+</h3>
 </div>
 
 <div className="grid grid-cols-1 border-l border-t border-[#332E2A]/15 sm:grid-cols-2 lg:grid-cols-4">
@@ -147,9 +147,9 @@ function Work() {
 
 {/* Leadership & Volunteering */}
 <div className="mx-auto mt-12 max-w-[1400px] px-5 sm:px-8 lg:px-12">
-  <h3 className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#4D5440]">
-    Leadership & Volunteering
-  </h3>
+<h3 className="mb-6 text-2xl font-semibold tracking-[-0.04em] text-[#4D5440] sm:text-3xl">
+  Leadership & Volunteering
+</h3>
 </div>
 
 <div className="grid grid-cols-1 border-l border-t border-[#332E2A]/15 sm:grid-cols-2 lg:grid-cols-5">
