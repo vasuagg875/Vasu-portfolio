@@ -2,6 +2,34 @@ import { Link, useParams, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 
 const projects = {
+  "tab-engagement-solutions": {
+    title: "TAB Engagement Solutions",
+    subtitle: "Take A Break · Employee Engagement & Team Building",
+    role: "Intern",
+    date: "November 2026 — Present",
+
+    aboutTitle: "Inside Take A Break",
+
+    about:
+      "Take A Break is an employee engagement and experiential events company that creates meaningful experiences to bring people together. Its work spans team-building activities, corporate offsites, MICE events, themed experiences and employee engagement initiatives.",
+
+    contribution:
+      "As an intern at TAB Engagement Solutions LLP, I support the planning, coordination and on-ground execution of corporate employee engagement and team-building events. Working across different aspects of event operations, I contribute to turning ideas and concepts into engaging experiences.",
+
+    links: [
+      {
+        label: "Visit Take A Break",
+        url: "https://www.teambonding.in/",
+      },
+      {
+        label: "@takeabreak.india",
+        url: "https://www.instagram.com/takeabreak.india/",
+      },
+    ],
+
+    images: [],
+  },
+
   "office-of-student-affairs": {
     title: "Office of Student Affairs",
     subtitle: "Chitkara University",
@@ -92,7 +120,7 @@ const projects = {
     title: "Eventure",
     subtitle: "Chitkara University",
     role: "Founder & Head",
-    date: "April 2026 — Present",
+    date: "April 2026 — December 2026",
 
     aboutTitle: "About Eventure",
 
@@ -209,7 +237,7 @@ const projects = {
     title: "C2S2 Literayllis",
     subtitle: "Chitkara University",
     role: "Coordinator",
-    date: "September 2024 — Present",
+    date: "September 2024 — December 2026",
 
     aboutTitle: "The Club",
 
